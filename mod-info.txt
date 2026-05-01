@@ -1,0 +1,4 @@
+[mod]
+title: Naruto Shippuden Warfare
+description: Six ninja village factions battle for supremacy. Each faction fields builders, close-range taijutsu fighters, long-range ninjutsu users, elite shinobi, four support types (healer, buffer, debuffer, scout), and three unique heroes limited to one at a time. Includes resource extractors, defensive turrets, repair depots, and tech buildings per faction. Factions: Hidden Leaf (best healing), Akatsuki (best debuff), Hidden Sand (best buffing/sand armor), Hidden Mist (best scouting), Hidden Cloud (best speed buffs), Hidden Stone (best physical debuff).
+thumbnail: thumbnail.png
